@@ -23,4 +23,4 @@ SeModFx was started as a derived version of SeServerExtender project, but is now
 + Custom World Missions (non-scenario mode)
 + Replace in-game scripts blocks with LUA
 
-For more detailed information, please see the [[Main FAQ|FAQ]] and [[Help Topics|HelpTopics]] section.
+For more detailed information, please see the [[Main FAQ|FAQ]] and [[Help Topics|Help]] section.
