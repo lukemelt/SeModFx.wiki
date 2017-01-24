@@ -20,3 +20,6 @@ A: See our [[Help Topics|Help]] page.
 
 ####Q:  What if my question is not listed here?
 A: Post an issue, if it is common enough, we will add it to the FAQ.
+
+####Q:  Can you contribute code?
+A: In general the answer is yes, you can submit pull requests, and we will review them.  
