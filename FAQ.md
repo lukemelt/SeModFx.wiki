@@ -16,7 +16,7 @@ A:  Log an issue on GitHub.  It will be triaged and addressed.
 A: As often as needed.  If a weekly patch breaks it, SeModFx fixes are made as quickly as possible.
 
 ####Q:  Where do I find API and help documentation.
-A: See our [[Online Help|Help]].
+A: See our [[Help Topics|Help]] page.
 
 ####Q:  What if my question is not listed here?
 A: Post an issue, if it is common enough, we will add it to the FAQ.
