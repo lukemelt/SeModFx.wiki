@@ -1,6 +1,6 @@
 #SeModFx Help Index
 
-+ [[Api Documentation|Docs]]
++ [[Documentation|Docs]]
 
 + [[Samples and Walkthroughs|Samples]]
 
