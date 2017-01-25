@@ -16,6 +16,8 @@
 
 *    [[Session Component Dependencies||Docs-SessionComponents-InputHandling]]
 
+[[Api Reference|Docs-API]]
+
 *    [[Session Component Input||Docs-SessionComponents-InputHandling]]
 
 [[Entity Components|Docs-EntityComponents]]
