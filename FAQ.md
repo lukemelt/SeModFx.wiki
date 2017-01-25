@@ -15,6 +15,9 @@ A:  Log an issue on GitHub.  It will be triaged and addressed.
 ####Q:  How often does SeModFx release?
 A: As often as needed.  If a weekly patch breaks it, SeModFx fixes are made as quickly as possible.
 
+####Q:  If I enable SeModFx, can I still connect and use vanilla worlds?
+A:  Yes and No.  Currently, remotely connecting to Vanilla servers is broken, but running local games without mods works fine.  We are working on it.
+
 ####Q:  Where do I find API and help documentation.
 A: See our [[Help Topics|Help]] page.
 
