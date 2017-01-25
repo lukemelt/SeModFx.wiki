@@ -1,4 +1,4 @@
-*[[Object Builders|Docs-ObjectBuilders]]
+[[Object Builders|Docs-ObjectBuilders]]
 
 *    [[Game Saves|Docs-ObjectBuilder-GameSaves]]
 
